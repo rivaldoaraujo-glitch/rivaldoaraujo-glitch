@@ -1,4 +1,4 @@
-=## 👋 Olá, sou o Rivaldo!
+👋 Olá, sou o Rivaldo!
 
 **Analista de Planejamento de Dados | Foco em Insights**<br>
 Recém-formado em TI | Primeiro emprego como Analista de Planejamento<br>Transformando dados em decisões inteligentes
@@ -43,18 +43,6 @@ Atualmente, estou expandindo meus conhecimentos em:
 
 ---
 
-## 📈 Estatísticas do GitHub
-
-<!-- GitHub stats - requer token para dados reais -->
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top/?username=RivaldoAraujo&theme=dark&include_all_commits=true&count=10&hide=prs&subtitle_color=7f8c8d&text_color=c9d1d9&repo_color=236ffa" alt="Top Langs">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RivaldoAraujo&theme=dark&hide_border=false&include_all_commits=true&count=10&disable_icons=false&avatar_size=70&stroke=6f42c1" alt="GitHub Stats">
-</p>
-
----
 
 ## 🎯 Objetivos Atuais
 
@@ -69,8 +57,6 @@ Atualmente, estou expandindo meus conhecimentos em:
 
 <p align="center">
   <a href="https://www.linkedin.com/in/rivaldo-araujo-4a1a07354/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:rivaldo.araujo@example.com"><img src="https://img.shields.io/badge/E-mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
-</p>
 
 ---
 
