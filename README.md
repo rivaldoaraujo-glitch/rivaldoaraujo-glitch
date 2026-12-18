@@ -12,7 +12,6 @@ Recém-formado em TI | Primeiro emprego como Analista de Planejamento<br>Transfo
   <a href="https://www.mysql.com"><img src="https://img.shields.io/badge/SQL-005555?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"></a>
   <img src="https://img.shields.io/badge/HTML-5E5E5E?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++">
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js">
 </p>
 
